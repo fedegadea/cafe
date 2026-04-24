@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafetería – Menú</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="cafe-logo">
+      <span class="cafe-logo-icon">☕</span>
+      <div>
+        <span class="cafe-logo-text" id="cafeNombre">Cafetería</span>
+        <span class="cafe-logo-sub">Menú digital</span>
+      </div>
+    </a>
+    <a href="https://wa.me/5491100000000" class="header-wapp" id="headerWapp" target="_blank">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Pedir por WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-badge">🌟 Menú del día</div>
+  <h1>El sabor que<br/><span>te espera</span></h1>
+  <p>Elegí lo que más te antoje y hacé tu pedido directo por WhatsApp. ¡Rápido y fácil!</p>
+  <a href="#menu" class="hero-cta">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Ver el menú
+  </a>
+</section>
+
+<!-- ── MENU ── -->
+<section class="menu-section" id="menu">
+  <div class="menu-title">
+    <h2>Nuestro Menú</h2>
+    <p>Todo hecho con amor y los mejores ingredientes</p>
+  </div>
+
+  <!-- Tabs de categorías -->
+  <div class="cat-tabs" id="catTabs">
+    <button class="cat-tab active" data-cat="todos">Todo</button>
+  </div>
+
+  <!-- Grid de productos -->
+  <div class="product-grid" id="productGrid">
+    <!-- Loading skeleton -->
+    <div class="skel-card"></div>
+    <div class="skel-card"></div>
+    <div class="skel-card"></div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">☕ Cafetería</div>
+    <p class="footer-tagline">El mejor café de la ciudad</p>
+    <div class="footer-links">
+      <a href="https://wa.me/5491100000000" target="_blank">📱 WhatsApp</a>
+      <a href="#menu">🍽️ Menú</a>
+    </div>
+    <p class="footer-copy">© 2025 Cafetería · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<script>
+  // ── CONFIGURACIÓN ──
+  // Cambiá el número de WhatsApp (formato internacional, sin + ni espacios)
+  const WAPP_NUMBER = '5491100000000';
+
+  // URL del JSON de productos en GitHub
+  const PRODUCTOS_URL = 'https://raw.githubusercontent.com/fedegadea/cafe/main/productos.json';
+
+  // ── CARGAR PRODUCTOS ──
+  async function cargarProductos() {
+    try {
+      const res = await fetch(PRODUCTOS_URL + '?t=' + Date.now());
+      if (!res.ok) throw new Error('no fetch');
+      const data = await res.json();
+      return data.productos;
+    } catch(e) {
+      // Fallback: productos por defecto si no se puede conectar
+      return PRODUCTOS_DEFAULT;
+    }
+  }
+
+  // Productos por defecto (fallback)
+  const PRODUCTOS_DEFAULT = [
+    { id:1, nombre:'Bowl de Yogur Griego', precio:3000, descripcion:'Con mix frutos secos (nueces, almendras, castañas, maní, pasas de uva y chips de banana), granola y frutos rojos.', categoria:'Desayunos', emoji:'🥣', activo:true },
+    { id:2, nombre:'Desayuno / Merienda Tradicional', precio:3500, descripcion:'Tazón de café con leche de 300ml más TRES finitas o 2 Medialunas.', categoria:'Desayunos', emoji:'🍽️', activo:true },
+    { id:3, nombre:'Medialunas Calentitas', precio:1000, descripcion:'Exquisita medialuna tamaño extra grande. Con dulce de leche $1.500 · Con jamón y queso $2.500. Para llevar: $700 c/u.', categoria:'Panadería', emoji:'🥐', activo:true },
+    { id:4, nombre:'Frappuccino', precio:4500, descripcion:'Bebida fría a base de café espresso doble, leche texturizada y crema batida. 280ml. Sabores: Vainilla y canela, Moka, Caramelo, Dulce de leche.', categoria:'Bebidas', emoji:'🧋', activo:true },
+    { id:5, nombre:'Capuchino', precio:3500, descripcion:'Café con leche muy cremoso con un toque de canela y cacao amargo. Servido en copa de 280ml.', categoria:'Bebidas', emoji:'☕', activo:true }
+  ];
+
+  // ── RENDERIZAR ──
+  function formatPrecio(n) {
+    return '$' + n.toLocaleString('es-AR');
+  }
+
+  function wappLink(producto) {
+    const msg = encodeURIComponent(`Hola! Quiero pedir:\n*${producto.nombre}* – ${formatPrecio(producto.precio)}\n¿Está disponible?`);
+    return `https://wa.me/${WAPP_NUMBER}?text=${msg}`;
+  }
+
+  function renderProductos(productos, catFiltro = 'todos') {
+    const grid = document.getElementById('productGrid');
+    const activos = productos.filter(p => p.activo && (catFiltro === 'todos' || p.categoria === catFiltro));
+
+    if (activos.length === 0) {
+      grid.innerHTML = `<div class="empty-state" style="display:block;grid-column:1/-1;padding:60px 20px;text-align:center;color:#7a5c4a">
+        <div style="font-size:48px;margin-bottom:12px">🍃</div>
+        <p>No hay productos en esta categoría por ahora.</p>
+      </div>`;
+      return;
+    }
+
+    grid.innerHTML = activos.map(p => `
+      <div class="product-card">
+        <div class="product-emoji">${p.emoji}</div>
+        <div class="product-body">
+          <span class="product-cat">${p.categoria}</span>
+          <h3 class="product-name">${p.nombre}</h3>
+          <p class="product-desc">${p.descripcion}</p>
+          <div class="product-price">${formatPrecio(p.precio)} <span>por unidad</span></div>
+        </div>
+        <a href="${wappLink(p)}" class="btn-wapp" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Pedir por WhatsApp
+        </a>
+      </div>
+    `).join('');
+  }
+
+  function renderCats(productos) {
+    const cats = [...new Set(productos.filter(p => p.activo).map(p => p.categoria))];
+    const tabs = document.getElementById('catTabs');
+    cats.forEach(cat => {
+      const btn = document.createElement('button');
+      btn.className = 'cat-tab';
+      btn.dataset.cat = cat;
+      btn.textContent = cat;
+      tabs.appendChild(btn);
+    });
+
+    tabs.addEventListener('click', e => {
+      const btn = e.target.closest('.cat-tab');
+      if (!btn) return;
+      tabs.querySelectorAll('.cat-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderProductos(productos, btn.dataset.cat);
+    });
+  }
+
+  // ── INIT ──
+  (async () => {
+    const productos = await cargarProductos();
+    renderProductos(productos);
+    renderCats(productos);
+
+    // Actualizar links de WhatsApp con número real
+    document.getElementById('headerWapp').href = `https://wa.me/${WAPP_NUMBER}`;
+    document.querySelectorAll('.footer-links a[href*="wa.me"]').forEach(a => {
+      a.href = `https://wa.me/${WAPP_NUMBER}`;
+    });
+  })();
+</script>
+</body>
+</html>

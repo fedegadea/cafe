@@ -1,0 +1,49 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Bowl de Yogur Griego",
+      "precio": 3000,
+      "descripcion": "Con mix frutos secos (nueces, almendras, castañas, maní, pasas de uva y chips de banana), granola y frutos rojos.",
+      "categoria": "Desayunos",
+      "emoji": "🥣",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "Desayuno / Merienda Tradicional",
+      "precio": 3500,
+      "descripcion": "Tazón de café con leche de 300ml más TRES finitas o 2 Medialunas.",
+      "categoria": "Desayunos",
+      "emoji": "🍽️",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "nombre": "Medialunas Calentitas",
+      "precio": 1000,
+      "descripcion": "Exquisita medialuna tamaño extra grande. Con dulce de leche $1.500 · Con jamón y queso $2.500. Para llevar: $700 c/u.",
+      "categoria": "Panadería",
+      "emoji": "🥐",
+      "activo": true
+    },
+    {
+      "id": 4,
+      "nombre": "Frappuccino",
+      "precio": 4500,
+      "descripcion": "Bebida fría a base de café espresso doble, leche texturizada y crema batida. 280ml. Sabores: Vainilla y canela, Moka, Caramelo, Dulce de leche.",
+      "categoria": "Bebidas",
+      "emoji": "🧋",
+      "activo": true
+    },
+    {
+      "id": 5,
+      "nombre": "Capuchino",
+      "precio": 3500,
+      "descripcion": "Café con leche muy cremoso con un toque de canela y cacao amargo. Servido en copa de 280ml.",
+      "categoria": "Bebidas",
+      "emoji": "☕",
+      "activo": true
+    }
+  ]
+}
